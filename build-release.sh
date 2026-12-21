@@ -15,6 +15,7 @@ if [[ -n $(find "$stage/ozeki-corporate" -type l -print -quit) ]]; then echo 'Sy
 find "$stage/ozeki-corporate" -type f ! -name '*.png' -exec sed -i 's/\r$//' {} +
 mkdir -p "$output_dir"
 (cd "$stage" && zip -q -r "ozeki-corporate-$version.zip" ozeki-corporate)
-cp "$stage/ozeki-corporate-$version.zip" "$output_dir/"
+python3 "$root/tests/verify-release.py" "$stage/ozeki-corporate-$version.zip"
+( set -C; cat "$stage/ozeki-corporate-$version.zip" > "$output_dir/ozeki-corporate-$version.zip" )
 sha256sum "$output_dir/ozeki-corporate-$version.zip"
 echo "staging=$stage"

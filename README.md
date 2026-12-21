@@ -64,7 +64,9 @@ Run:
 bash build-release.sh
 ```
 
-This creates `build/ozeki-corporate-0.3.0.zip`. The ZIP includes runtime theme
+The build requires Bash, Python 3, zip and sha256sum. Use an empty output directory for a rebuild. Existing ZIPs are preserved.
+
+This creates `build/ozeki-corporate-0.3.1.zip`. The ZIP includes runtime theme
 files, the starter image and provenance, guides, license and screenshot. It
 excludes Git metadata, development documentation, build scripts and separate
 test fixtures.
