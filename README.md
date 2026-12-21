@@ -13,7 +13,7 @@ plus setup guidance in English and Japanese.
 
 Ozeki Corporate is published on [WordPress.org](https://wordpress.org/themes/ozeki-corporate/).
 In WordPress, open **Appearance > Themes > Add New**, search for **Ozeki Corporate**,
-then install and activate it. The directory release documented here is 0.3.0.
+then install and activate it. To install **0.3.1** directly, download the [WordPress.org ZIP](https://downloads.wordpress.org/theme/ozeki-corporate.0.3.1.zip). See the [release and upgrade checks](docs/release-0.3.1.md).
 
 Start with your services page. Open **Appearance > Ozeki Corporate Guide**,
 choose a starter pattern, replace the example content, and review the page
